@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pharmacy Expiry Tracker</title>
+    <!-- Link the web app manifest -->
+    <link rel="manifest" href="manifest.json" />
+    <!-- Provide a theme color for the browser chrome on mobile devices -->
+    <meta name="theme-color" content="#008000" />
+    <!-- Simple styles for layout -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <img src="icon.png" alt="App Icon" class="app-icon" />
+      <h1>Pharmacy&nbsp;Expiry&nbsp;Tracker</h1>
+    </header>
+    <main class="app-main">
+      <section class="controls">
+        <div class="scan-controls">
+          <button id="start-scan" class="btn primary">Start Scan</button>
+          <button id="stop-scan" class="btn secondary" disabled>Stop Scan</button>
+        </div>
+        <div class="manual-entry">
+          <input id="manual-code" type="text" placeholder="Enter RMS/GTIN code" />
+          <button id="manual-submit" class="btn">Lookup</button>
+        </div>
+      </section>
+      <section class="scanner-container">
+        <!-- Video preview for camera stream -->
+        <video id="video" class="video-preview" playsinline muted></video>
+        <p id="scan-hint" class="scan-hint">Align a barcode or QR/GS1 code within the frame to scan.</p>
+      </section>
+      <section id="result" class="result">
+        <!-- Scan results will appear here -->
+      </section>
+    </main>
+    <footer class="app-footer">
+      <p>Data stored locally – works offline once loaded. &copy; 2026</p>
+    </footer>
+    <!-- Import our application script -->
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

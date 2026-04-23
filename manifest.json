@@ -1,0 +1,16 @@
+{
+  "name": "Pharmacy Expiry Tracker",
+  "short_name": "ExpiryTracker",
+  "description": "A Progressive Web App to scan pharmaceutical barcodes and track product expiry dates and batches.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f7f7f7",
+  "theme_color": "#008000",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

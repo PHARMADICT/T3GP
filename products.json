@@ -1,0 +1,38 @@
+[
+  {
+    "gtin": "08901234567890",
+    "internal_code": "RMS123456",
+    "name": "Paracetamol 500 mg Tablet",
+    "description": "Analgesic and antipyretic used to relieve mild to moderate pain and reduce fever.",
+    "expiry": "2026-12-31",
+    "batch": "BATCH123",
+    "supplier": "HealthPharma Co."
+  },
+  {
+    "gtin": "08901234567901",
+    "internal_code": "RMS987654",
+    "name": "Amoxicillin 250 mg Capsule",
+    "description": "Broad-spectrum antibiotic used to treat a variety of bacterial infections.",
+    "expiry": "2025-08-20",
+    "batch": "BATCH567",
+    "supplier": "MedPlus Pharmaceuticals"
+  },
+  {
+    "gtin": "08901234567891",
+    "internal_code": "RMS456789",
+    "name": "Ibuprofen 400 mg Tablet",
+    "description": "Non‑steroidal anti‑inflammatory drug (NSAID) used to reduce inflammation and pain.",
+    "expiry": "2024-07-15",
+    "batch": "BATCH999",
+    "supplier": "MediCare Supplies"
+  },
+  {
+    "gtin": "08901234567892",
+    "internal_code": "RMS112233",
+    "name": "Cetirizine 10 mg Tablet",
+    "description": "Second‑generation antihistamine used to treat allergy symptoms such as sneezing and runny nose.",
+    "expiry": "2027-01-30",
+    "batch": "BATCH321",
+    "supplier": "PharmaOne Industries"
+  }
+]
